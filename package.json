@@ -1,0 +1,53 @@
+{
+  "name": "dsh-server-ops-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Server ops panel for DSH Desktop: manage Linux servers over SSH and read live status.",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "ssh",
+    "server",
+    "server-manager"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anypasss/dsh-server-ops-desktop.git"
+  },
+  "bugs": {
+    "url": "https://github.com/anypasss/dsh-server-ops-desktop/issues"
+  },
+  "homepage": "https://github.com/anypasss/dsh-server-ops-desktop#readme",
+  "license": "MIT"
+}

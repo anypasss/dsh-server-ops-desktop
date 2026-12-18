@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "title": "Server ops",
+    "description": "Manage Linux servers from the sidebar: add, rename and remove servers, switch the current one, and probe live status over SSH keys (reachability, load, memory, disk, os and uptime)."
+  },
+  "strings": {
+    "renameButton": "Rename",
+    "renameSave": "Save",
+    "renameSaving": "Saving…",
+    "renameCancel": "Cancel",
+    "renamePlaceholder": "New server name",
+    "renameDone": "Renamed",
+    "errorEmpty": "Name cannot be empty",
+    "errorBlank": "Name cannot contain only whitespace",
+    "errorTooLong": "Name is too long: 40 characters max",
+    "errorControl": "Name cannot contain newlines or control characters",
+    "errorNotText": "Name must be text",
+    "errorMissingServer": "Server not found"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "title": "服务器管家",
+    "description": "在侧边栏管理多台 Linux 服务器：增删服务器、改名、切换当前服务器、通过 SSH 密钥巡检并展示状态（连通性、负载、内存、磁盘、系统与运行时间）。"
+  },
+  "strings": {
+    "renameButton": "改名",
+    "renameSave": "保存",
+    "renameSaving": "保存中…",
+    "renameCancel": "取消",
+    "renamePlaceholder": "新的服务器名称",
+    "renameDone": "已改名",
+    "errorEmpty": "名称不能为空",
+    "errorBlank": "名称不能只包含空白字符",
+    "errorTooLong": "名称过长：最多 40 个字符",
+    "errorControl": "名称不能包含换行或控制字符",
+    "errorNotText": "名称必须是文本",
+    "errorMissingServer": "服务器不存在"
+  }
+}
